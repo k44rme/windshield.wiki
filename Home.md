@@ -4,6 +4,6 @@ Welcome to the windshield wiki!
 
 [[Getting started]]
 
-[[Comments]]
+[[Commentaries]]
 
 [[Config]]
